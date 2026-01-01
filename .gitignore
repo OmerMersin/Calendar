@@ -1,0 +1,13 @@
+.DS_Store
+
+# Build artifacts
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# App outputs
+calendar
+calendar.db
+imgui.ini
